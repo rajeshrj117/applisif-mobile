@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Appli’SIF</string>
+    <string name="title_activity_main">Appli’SIF</string>
+    <string name="package_name">com.asifformation.applisif</string>
+    <string name="custom_url_scheme">com.asifformation.applisif</string>
+</resources>

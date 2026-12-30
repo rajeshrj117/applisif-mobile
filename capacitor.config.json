@@ -1,0 +1,6 @@
+{
+  "appId": "com.asifformation.applisif",
+  "appName": "Appli’SIF",
+  "webDir": "www",
+  "server": { "url": "https://asifformation.com", "errorPath": "error.html" }
+}
